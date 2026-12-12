@@ -1,5 +1,5 @@
 # Stage 1: Build
-FROM node:20-alpine AS builder
+FROM node:25-alpine AS builder
 
 # Install build dependencies for Prisma
 RUN apk add --no-cache openssl
@@ -16,7 +16,7 @@ RUN npx prisma generate
 RUN npm run build
 
 # Stage 2: Production
-FROM node:20-alpine
+FROM node:25-alpine
 WORKDIR /app
 
 # Install runtime dependencies for Prisma

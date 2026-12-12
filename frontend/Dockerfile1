@@ -21,7 +21,7 @@ RUN npm run build
 # ============================
 # Stage 2: Serve ด้วย Nginx
 # ============================
-FROM nginx:1.27-alpine
+FROM nginx:1.29-alpine
 
 # ใช้ default Nginx config ไปเลย (ไม่ต้องลบ default.conf)
 # แค่เอา static files ไปวางแทนที่ที่ /usr/share/nginx/html

@@ -18,7 +18,7 @@ ENV VITE_API_URL=$VITE_API_URL
 RUN npx quasar build
 
 # Stage 2: Production - serve ด้วย Nginx
-FROM nginx:1.27-alpine
+FROM nginx:1.31-alpine
 
 # Copy custom nginx config
 COPY nginx.conf /etc/nginx/conf.d/default.conf
